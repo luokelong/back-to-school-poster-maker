@@ -6,6 +6,10 @@
 
 Design bright, crisp **Back to School** flyers and classroom posters right in your browser—no design software required. **Back to School Poster Maker** lets teachers, PTA volunteers, school staff, and parents customize bold layered headlines, event date/venue/time capsules, school contact details, quick event presets, and playful classroom illustrations, then export a 100% vector PDF built for razor-sharp home, office, or print-shop printing.
 
+Visit [https://printreadytool.com/tools/back-to-school-poster-maker](https://printreadytool.com/tools/back-to-school-poster-maker) to try out online tool.
+
+![Back to School Poster Maker](https://static.printreadytool.com/tool-preview/1798537910401-cpfxz9.png)
+
 ## Key Features
 
 - **100% Vector Classroom Artwork & Typography** — Every letter, scalloped badge, paper airplane doodle, event pill, cloud layer, giant pencil, waving student, alarm clock, and spiral notebook is rendered as crisp vector graphics so printed posters stay sharp at any DPI.
@@ -21,21 +25,21 @@ Design bright, crisp **Back to School** flyers and classroom posters right in yo
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white line-art poster with subtle graph grid and clean monochrome illustrations | Everyday school copiers, backpack flyers, and low-ink handouts |
-| **Classroom Sky** | Pro | Vibrant sky-blue, sunny-yellow, and coral color palette on crisp light graph paper with full-color clouds and classroom scene | Classroom welcome doors, hallway bulletin boards, and orientation posters |
-| **Chalkboard Classic** | Pro | Deep green slate chalkboard canvas with bright white, butter-yellow, and coral chalk accents | Nostalgic classroom displays, open house signage, and teacher boards |
-| **Warm Notebook** | Pro | Soft cream graph paper with collegiate navy, marigold ochre, terracotta, and sage green tones paired with classic serif copy | Parent welcome folders, academy notices, and bulletin frames |
+| Theme                  | Tier | Visual Style                                                                                                                  | Best For                                                                  |
+| ---------------------- | ---- | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| **Ink Saver**          | Free | Crisp black-and-white line-art poster with subtle graph grid and clean monochrome illustrations                               | Everyday school copiers, backpack flyers, and low-ink handouts            |
+| **Classroom Sky**      | Pro  | Vibrant sky-blue, sunny-yellow, and coral color palette on crisp light graph paper with full-color clouds and classroom scene | Classroom welcome doors, hallway bulletin boards, and orientation posters |
+| **Chalkboard Classic** | Pro  | Deep green slate chalkboard canvas with bright white, butter-yellow, and coral chalk accents                                  | Nostalgic classroom displays, open house signage, and teacher boards      |
+| **Warm Notebook**      | Pro  | Soft cream graph paper with collegiate navy, marigold ochre, terracotta, and sage green tones paired with classic serif copy  | Parent welcome folders, academy notices, and bulletin frames              |
 
 > All **Pro** themes can be previewed freely in real time before downloading. Free-tier exports using **Ink Saver** include a subtle centered `PrintReadyTool.com` footer credit; Pro members and all Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -55,21 +59,27 @@ Design bright, crisp **Back to School** flyers and classroom posters right in yo
 ## Frequently Asked Questions
 
 ### Why export a vector PDF instead of a standard image?
+
 A 100% vector PDF stores text, shapes, and classroom illustrations mathematically rather than as pixels, so every headline, pill border, and doodle prints razor-sharp at any resolution without blurry edges.
 
 ### Can I hide the scalloped badge or the bottom illustration?
+
 Yes. Clearing the **Badge** field automatically removes the scalloped badge and centers your **Top Headline**, and toggling off **Bottom Scene Illustration** under **4. Visual Accents** cleanly rebalances the poster for a minimalist handout layout.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch freely between **Classroom Sky**, **Chalkboard Classic**, and **Warm Notebook**, customize all your text, and zoom in on the live preview before choosing to download with Pro access, or switch to **Ink Saver** for free downloads.
 
 ### Does the exported poster include a watermark?
+
 Free-tier downloads using the free **Ink Saver** theme include a small, understated `PrintReadyTool.com` credit centered in the bottom margin. Pro members and all Pro themes export completely watermark-free.
 
 ### What paper weight works best for printing?
+
 Use standard 24 lb (90 gsm) copy paper for quick black-and-white **Ink Saver** handouts, or 65–80 lb (176–216 gsm) matte cardstock for vivid full-color classroom door and bulletin board posters. Print at **100% / Actual Size** with "Fit to Page" disabled.
 
 ### Will my poster draft stay saved if I refresh the page?
+
 Yes. All text fields, visual layer toggles, paper size, and theme selections are automatically saved locally in your browser and restored when you return—privately on your device, with no account needed.
 
 ## Keywords
