@@ -1,0 +1,8 @@
+{
+  "name": "Back to School Poster Maker",
+  "description": "Customize headlines, event pills, school details & themes for 100% vector printable Back to School posters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
